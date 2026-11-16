@@ -1,0 +1,303 @@
+{
+ "_note": "Quiz bank for the realistic fiction detail course. 'answer' is a 0-based index into options.",
+ "step-01": {
+  "title": "Step 1 — What Is Realistic Fiction?",
+  "questions": [
+   {
+    "q": "Realistic fiction is…",
+    "options": [
+     "a true story",
+     "a made-up story that could really happen",
+     "a story with magic",
+     "a report about your weekend"
+    ],
+    "answer": 1,
+    "why": "Made up — but the people, place and problem could all be real. No magic, no dragons."
+   },
+   {
+    "q": "Which idea IS realistic fiction?",
+    "options": [
+     "A boy finds a dragon egg",
+     "A girl loses her brother on the MTR",
+     "A wizard casts a spell at school",
+     "A superhero saves Hong Kong"
+    ],
+    "answer": 1,
+    "why": "It could really happen — that's the whole test."
+   },
+   {
+    "q": "What is the 'engine' of every story?",
+    "options": [
+     "The setting",
+     "The problem",
+     "The character's name",
+     "The title"
+    ],
+    "answer": 1,
+    "why": "No problem = no story, just a diary."
+   },
+   {
+    "q": "Where do the best realistic fiction ideas come from?",
+    "options": [
+     "Copying a movie",
+     "Real feelings + a 'what if…?'",
+     "The longest book you can find",
+     "Nothing — you just invent everything"
+    ],
+    "answer": 1,
+    "why": "Real feeling + made-up events = realistic fiction."
+   },
+   {
+    "q": "The trap that makes stories SHORT is…",
+    "options": [
+     "writing neatly",
+     "being vague — 'one day something happened'",
+     "using dialogue",
+     "having a problem"
+    ],
+    "answer": 1,
+    "why": "Vague = nothing to picture. Pick one character, one place, one specific problem."
+   }
+  ]
+ },
+ "step-02": {
+  "title": "Step 2 — Show, Don't Tell",
+  "questions": [
+   {
+    "q": "Which sentence SHOWS nervousness instead of telling it?",
+    "options": [
+     "I was very nervous.",
+     "I felt so scared.",
+     "I read the notice again, hoping it would say something different.",
+     "Nervousness is a feeling everyone knows."
+    ],
+    "answer": 2,
+    "why": "The action shows it — the word 'nervous' never appears."
+   },
+   {
+    "q": "Which is NOT a way to show a feeling?",
+    "options": [
+     "Body actions",
+     "Senses",
+     "Thoughts",
+     "Naming the feeling"
+    ],
+    "answer": 3,
+    "why": "Naming it IS telling. Show with body, senses, or thoughts."
+   },
+   {
+    "q": "'I was angry' → show it:",
+    "options": [
+     "I slammed the door and threw my bag down.",
+     "I was so so angry.",
+     "Anger is bad.",
+     "My anger level was high."
+    ],
+    "answer": 0,
+    "why": "Actions show anger — and add a whole sentence of detail."
+   },
+   {
+    "q": "Should you write BOTH the feeling word and the showing?",
+    "options": [
+     "Yes, always",
+     "No — show it and trust the reader",
+     "Only the feeling word",
+     "Twice, to be safe"
+    ],
+    "answer": 1,
+    "why": "Doing both is like laughing at your own joke. Show, and trust the reader."
+   },
+   {
+    "q": "Why does show-don't-tell make writing LONGER?",
+    "options": [
+     "You add extra words at random",
+     "Each feeling becomes actions, senses and thoughts — real content",
+     "You repeat the sentence",
+     "It doesn't"
+    ],
+    "answer": 1,
+    "why": "One feeling → three showing sentences. Length through content, not padding."
+   }
+  ]
+ },
+ "step-03": {
+  "title": "Step 3 — The Detail Toolbox",
+  "questions": [
+   {
+    "q": "Most writers only describe how things look. What should you also use?",
+    "options": [
+     "Longer paragraphs",
+     "Smell, sound, touch (and taste)",
+     "More exclamation marks",
+     "Bigger paper"
+    ],
+    "answer": 1,
+    "why": "The five senses — markets, classrooms and beaches are full of them."
+   },
+   {
+    "q": "'Dad cooked dinner' — which version uses small actions?",
+    "options": [
+     "Dad cooked dinner a lot.",
+     "Dad hummed as he chopped, wiping his hands on his apron every time the phone buzzed.",
+     "Dad cooked dinner very well and it was nice.",
+     "Dad is a good cook."
+    ],
+    "answer": 1,
+    "why": "Humming, chopping, wiping — small actions are free detail."
+   },
+   {
+    "q": "The rule of thumb for specifics is…",
+    "options": [
+     "name it, number it, or colour it",
+     "use the longest word",
+     "keep it general",
+     "say 'nice' a lot"
+    ],
+    "answer": 0,
+    "why": "'A brown dog with one flopped ear' — named, coloured, detailed."
+   },
+   {
+    "q": "What does one line of dialogue add?",
+    "options": [
+     "Only words",
+     "A voice, a feeling AND detail — all at once",
+     "Nothing",
+     "Extra pages"
+    ],
+    "answer": 1,
+    "why": "Dialogue is three tools in one — and it can show feelings too."
+   },
+   {
+    "q": "'It was my birthday and I was happy' — strongest upgrade?",
+    "options": [
+     "It was my birthday and I was SO happy.",
+     "The kitchen smelt of hot candles. 'Well?' Mum said. 'Aren't you going to make a wish?'",
+     "My birthday was the best day ever in my whole life.",
+     "I was happy happy happy."
+    ],
+    "answer": 1,
+    "why": "Smell (sense) + dialogue + small action — several tools stacked."
+   }
+  ]
+ },
+ "step-04": {
+  "title": "Step 4 — Stretch the Moment",
+  "questions": [
+   {
+    "q": "The #1 reason stories are too short:",
+    "options": [
+     "small handwriting",
+     "the writer rushes the best part",
+     "too many characters",
+     "bad spelling"
+    ],
+    "answer": 1,
+    "why": "Every event gets one sentence, and the story is over in eight lines."
+   },
+   {
+    "q": "Which part deserves SLOW MOTION?",
+    "options": [
+     "Travelling to school",
+     "The moment the problem hits",
+     "Going home",
+     "A normal breakfast"
+    ],
+    "answer": 1,
+    "why": "Stretch the big moment; travel quickly."
+   },
+   {
+    "q": "'I shot the ball and scored' — stretched, this becomes…",
+    "options": [
+     "I shot the ball and scored quickly.",
+     "One breath. The defender's shadow slid across my shoes… the ball hung on the rim… then it fell through.",
+     "I shot the ball and it went in and everyone was happy.",
+     "Scoring was good."
+    ],
+    "answer": 1,
+    "why": "Second-by-second, senses, thoughts — six times longer, a hundred times better."
+   },
+   {
+    "q": "Which is a 'Stretching Question'?",
+    "options": [
+     "'How do I end this?'",
+     "'What did the character see, hear and think in that half-second?'",
+     "'Is my handwriting neat?'",
+     "'What's for lunch?'"
+    ],
+    "answer": 1,
+    "why": "Plus: what happened first, second, third — and how did the body react?"
+   },
+   {
+    "q": "The camera trick for big moments:",
+    "options": [
+     "stay wide the whole time",
+     "wide shot → close shot (gym, then the hands on the ball)",
+     "never describe the setting",
+     "describe everything equally"
+    ],
+    "answer": 1,
+    "why": "Readers love the zoom-in."
+   }
+  ]
+ },
+ "step-05": {
+  "title": "Step 5 — Read Like a Writer",
+  "questions": [
+   {
+    "q": "Why was 'the twenty-one steps — I counted' stronger than 'I felt nervous'?",
+    "options": [
+     "It's longer",
+     "The counting SHOWS the nerves — no feeling word needed",
+     "It uses a hard word",
+     "It rhymes"
+    ],
+    "answer": 1,
+    "why": "Specifics + showing. And it leaves the ending open."
+   },
+   {
+    "q": "The Writer's X-Ray checks for…",
+    "options": [
+     "spelling only",
+     "feeling words, senses, specifics, speed, and voice",
+     "the date and title",
+     "how many pages"
+    ],
+    "answer": 1,
+    "why": "Five checks — find them in others' writing and you'll use them in yours."
+   },
+   {
+    "q": "The 'And Then?' test says…",
+    "options": [
+     "add 'and then' everywhere",
+     "your sentence's open question is your next sentence",
+     "stop after one sentence",
+     "never use 'and then'"
+    ],
+    "answer": 1,
+    "why": "'…and then what?' / 'what did it look like?' — the answer IS the detail."
+   },
+   {
+    "q": "Difference between detail and waffle?",
+    "options": [
+     "There is none",
+     "Detail shows something new; waffle just adds words",
+     "Waffle is better",
+     "Detail means longer words"
+    ],
+    "answer": 1,
+    "why": "Every added sentence should show something new."
+   },
+   {
+    "q": "The golden three (if you remember nothing else):",
+    "options": [
+     "long words, long sentences, long story",
+     "show one feeling, add one sense, name one thing specifically",
+     "write fast, write lots, check nothing",
+     "plan, plan, plan"
+    ],
+    "answer": 1,
+    "why": "Three moves and no teacher will write 'more detail!' again."
+   }
+  ]
+ }
+}
